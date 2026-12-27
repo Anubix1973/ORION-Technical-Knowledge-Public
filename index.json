@@ -1,0 +1,408 @@
+{
+  "schema_version": 1,
+  "cases": [
+    {
+      "id": "ORION-KB-0001",
+      "category": "python",
+      "reported": "2026-12-27",
+      "updated": "2026-12-27",
+      "status": "observed",
+      "keywords": [
+        "CPython",
+        "Windows",
+        "os.lstat",
+        "os.fstat",
+        "st_ctime_ns",
+        "st_birthtime",
+        "ChangeTime",
+        "file metadata"
+      ],
+      "title": "Windows CPython: path and descriptor views can disagree on st_ctime_ns",
+      "path": "cases/python/ORION-KB-0001.md"
+    },
+    {
+      "id": "ORION-KB-0002",
+      "category": "python",
+      "reported": "2026-12-25",
+      "updated": "2026-12-27",
+      "status": "verified-fix",
+      "keywords": [
+        "Python",
+        "isolated mode",
+        "-I",
+        "-B",
+        "ModuleNotFoundError",
+        "sys.path",
+        "bootstrap",
+        "test runner"
+      ],
+      "title": "Python isolated mode: a script can fail to import a sibling module",
+      "path": "cases/python/ORION-KB-0002.md"
+    },
+    {
+      "id": "ORION-KB-0003",
+      "category": "windows",
+      "reported": "2026-12-23",
+      "updated": "2026-12-27",
+      "status": "verified-fix",
+      "keywords": [
+        "Windows Event Log",
+        "event 1074",
+        "localization",
+        "restart",
+        "Italian"
+      ],
+      "title": "Localized Windows restart event text can reject a valid reboot",
+      "path": "cases/windows/ORION-KB-0003.md"
+    },
+    {
+      "id": "ORION-KB-0004",
+      "category": "python",
+      "reported": "2026-12-24",
+      "updated": "2026-12-27",
+      "status": "observed",
+      "keywords": [
+        "CPython",
+        "Windows",
+        "os.lstat",
+        "os.fstat",
+        "st_mode",
+        "executable bits"
+      ],
+      "title": "Windows CPython can synthesize different executable mode bits for path and descriptor views",
+      "path": "cases/python/ORION-KB-0004.md"
+    },
+    {
+      "id": "ORION-KB-0005",
+      "category": "windows",
+      "reported": "2026-12-24",
+      "updated": "2026-12-27",
+      "status": "verified-fix",
+      "keywords": [
+        "Windows SDK",
+        "NTFS",
+        "case sensitivity",
+        "header files",
+        "dependency inventory"
+      ],
+      "title": "Windows SDK inventory: file location and filename spelling are different checks",
+      "path": "cases/windows/ORION-KB-0005.md"
+    },
+    {
+      "id": "ORION-KB-0006",
+      "category": "diagnostic-tools",
+      "reported": "2026-12-24",
+      "updated": "2026-12-27",
+      "status": "reproduced",
+      "keywords": [
+        "MSVC",
+        "sourceDependencies",
+        "JSON",
+        "dependencies",
+        "duplicates"
+      ],
+      "title": "MSVC source dependency reports can contain repeated file paths",
+      "path": "cases/diagnostic-tools/ORION-KB-0006.md"
+    },
+    {
+      "id": "ORION-KB-0007",
+      "category": "diagnostic-tools",
+      "reported": "2026-12-24",
+      "updated": "2026-12-27",
+      "status": "reproduced",
+      "keywords": [
+        "COFF",
+        "MSVC",
+        ".drectve",
+        "padding",
+        "object parser"
+      ],
+      "title": "A nonempty COFF directive section can contain only whitespace",
+      "path": "cases/diagnostic-tools/ORION-KB-0007.md"
+    },
+    {
+      "id": "ORION-KB-0008",
+      "category": "diagnostic-tools",
+      "reported": "2026-12-24",
+      "updated": "2026-12-27",
+      "status": "observed",
+      "keywords": [
+        "MSVC",
+        "COFF",
+        ".chks64",
+        "section metadata",
+        "checksum"
+      ],
+      "title": "Observed MSVC .chks64 section layout is not proof of checksum validity",
+      "path": "cases/diagnostic-tools/ORION-KB-0008.md"
+    },
+    {
+      "id": "ORION-KB-0009",
+      "category": "powershell",
+      "reported": "2026-12-24",
+      "updated": "2026-12-27",
+      "status": "verified-fix",
+      "keywords": [
+        "PowerShell",
+        "variables",
+        "case insensitive",
+        "Get-FileHash",
+        "wrapper"
+      ],
+      "title": "PowerShell variable names differing only in case overwrite each other",
+      "path": "cases/powershell/ORION-KB-0009.md"
+    },
+    {
+      "id": "ORION-KB-0010",
+      "category": "windows",
+      "reported": "2026-12-24",
+      "updated": "2026-12-27",
+      "status": "observed",
+      "keywords": [
+        "Windows Job Objects",
+        "MSVC",
+        "cl.exe",
+        "vctip.exe",
+        "process lifetime"
+      ],
+      "title": "A Windows Job can remain populated after a compiler exits successfully",
+      "path": "cases/windows/ORION-KB-0010.md"
+    },
+    {
+      "id": "ORION-KB-0011",
+      "category": "windows",
+      "reported": "2026-12-24",
+      "updated": "2026-12-27",
+      "status": "verified-fix",
+      "keywords": [
+        "Win32",
+        "CompareObjectHandles",
+        "KernelBase.dll",
+        "ctypes",
+        "DLL exports",
+        "FFI"
+      ],
+      "title": "CompareObjectHandles: static ABI checks do not prove the DLL exports a function",
+      "path": "cases/windows/ORION-KB-0011.md"
+    },
+    {
+      "id": "ORION-KB-0012",
+      "category": "windows",
+      "reported": "2026-12-25",
+      "updated": "2026-12-27",
+      "status": "observed",
+      "keywords": [
+        "NTFS",
+        "hard links",
+        "WinSxS",
+        "st_nlink",
+        "FILE_ID_INFO",
+        "file identity"
+      ],
+      "title": "A Windows component can legitimately have more than one NTFS hard link",
+      "path": "cases/windows/ORION-KB-0012.md"
+    },
+    {
+      "id": "ORION-KB-0013",
+      "category": "networking",
+      "reported": "2026-12-26",
+      "updated": "2026-12-27",
+      "status": "verified-fix",
+      "keywords": [
+        "HTTP client",
+        "startup",
+        "reconnect",
+        "transient transport error",
+        "retry semantics"
+      ],
+      "title": "A successful reconnect during normal operation does not qualify disconnected startup",
+      "path": "cases/networking/ORION-KB-0013.md"
+    },
+    {
+      "id": "ORION-KB-0014",
+      "category": "windows",
+      "reported": "2026-12-26",
+      "updated": "2026-12-27",
+      "status": "verified-fix",
+      "keywords": [
+        "Windows",
+        "PowerShell",
+        "JSON",
+        "IOException",
+        "file sharing",
+        "telemetry snapshot"
+      ],
+      "title": "A JSON telemetry read can fail with a Windows sharing violation during an otherwise valid test",
+      "path": "cases/windows/ORION-KB-0014.md"
+    },
+    {
+      "id": "ORION-KB-0015",
+      "category": "diagnostic-tools",
+      "reported": "2026-12-21",
+      "updated": "2026-12-27",
+      "status": "verified-fix",
+      "keywords": [
+        "curl",
+        "Schannel",
+        "--no-sessionid",
+        "exit code 2",
+        "loopback",
+        "CLI options"
+      ],
+      "title": "curl unknown option can look like a TLS listener timeout",
+      "path": "cases/diagnostic-tools/ORION-KB-0015.md"
+    },
+    {
+      "id": "ORION-KB-0016",
+      "category": "python",
+      "reported": "2026-12-22",
+      "updated": "2026-12-27",
+      "status": "verified-fix",
+      "keywords": [
+        "Python",
+        "multiprocessing",
+        "Process.sentinel",
+        "exitcode",
+        "EOF",
+        "IPC"
+      ],
+      "title": "Worker process death and pipe EOF are independent IPC observations",
+      "path": "cases/python/ORION-KB-0016.md"
+    },
+    {
+      "id": "ORION-KB-0017",
+      "category": "software-engineering",
+      "reported": "2026-12-22",
+      "updated": "2026-12-27",
+      "status": "reproduced",
+      "keywords": [
+        "Python",
+        "concurrency",
+        "stale state",
+        "cooldown",
+        "multiple processes",
+        "regression"
+      ],
+      "title": "A per-instance cooldown can become stale when another process updates shared state",
+      "path": "cases/software-engineering/ORION-KB-0017.md"
+    },
+    {
+      "id": "ORION-KB-0018",
+      "category": "diagnostic-tools",
+      "reported": "2026-12-23",
+      "updated": "2026-12-27",
+      "status": "reproduced",
+      "keywords": [
+        "diagnostics",
+        "timeout",
+        "structured logging",
+        "exception chaining",
+        "worker progress"
+      ],
+      "title": "Terminal failure reports can hide partial progress and the original exception",
+      "path": "cases/diagnostic-tools/ORION-KB-0018.md"
+    },
+    {
+      "id": "ORION-KB-0019",
+      "category": "diagnostic-tools",
+      "reported": "2026-12-25",
+      "updated": "2026-12-27",
+      "status": "reproduced",
+      "keywords": [
+        "ctypes",
+        "ABI",
+        "sizeof",
+        "alignment",
+        "WCHAR",
+        "CATALOG_INFO"
+      ],
+      "title": "Equal structure sizeof can conceal an incorrect ctypes array length",
+      "path": "cases/diagnostic-tools/ORION-KB-0019.md"
+    },
+    {
+      "id": "ORION-KB-0020",
+      "category": "diagnostic-tools",
+      "reported": "2026-12-24",
+      "updated": "2026-12-27",
+      "status": "observed",
+      "keywords": [
+        "MSVC",
+        "Windows SDK",
+        "UCRT",
+        "wchar.h",
+        "COFF",
+        "COMDAT",
+        "selectany"
+      ],
+      "title": "An SDK header can introduce an unexpected external definition into a COFF object",
+      "path": "cases/diagnostic-tools/ORION-KB-0020.md"
+    },
+    {
+      "id": "ORION-KB-0021",
+      "category": "python",
+      "reported": "2026-12-25",
+      "updated": "2026-12-27",
+      "status": "verified-fix",
+      "keywords": [
+        "Python",
+        "name rebinding",
+        "truthiness",
+        "boolean",
+        "dictionary",
+        "regression test"
+      ],
+      "title": "Rebinding a boolean to a dictionary can misclassify simulated results as native",
+      "path": "cases/python/ORION-KB-0021.md"
+    },
+    {
+      "id": "ORION-KB-0022",
+      "category": "software-engineering",
+      "reported": "2026-12-25",
+      "updated": "2026-12-27",
+      "status": "reproduced",
+      "keywords": [
+        "file inventory",
+        "manifest",
+        "directory snapshot",
+        "test oracle",
+        "set equality"
+      ],
+      "title": "Two identical directory snapshots do not establish expected membership",
+      "path": "cases/software-engineering/ORION-KB-0022.md"
+    },
+    {
+      "id": "ORION-KB-0023",
+      "category": "software-engineering",
+      "reported": "2026-12-23",
+      "updated": "2026-12-27",
+      "status": "reproduced",
+      "keywords": [
+        "test fixture",
+        "regression",
+        "fault injection",
+        "boundary",
+        "test oracle",
+        "concurrency"
+      ],
+      "title": "A test can inject a fault at the wrong boundary even when its assertion is correct",
+      "path": "cases/software-engineering/ORION-KB-0023.md"
+    },
+    {
+      "id": "ORION-KB-0024",
+      "category": "software-engineering",
+      "reported": "2026-12-26",
+      "updated": "2026-12-27",
+      "status": "verified-fix",
+      "keywords": [
+        "line endings",
+        "CRLF",
+        "LF",
+        "binary patch",
+        "reverse comparison",
+        "encoding"
+      ],
+      "title": "Mixed CRLF and LF line endings can defeat a byte-preserving patch",
+      "path": "cases/software-engineering/ORION-KB-0024.md"
+    }
+  ]
+}
