@@ -18,3 +18,23 @@ These instructions apply to human and automated contributors. Read this file bef
 This is a technical knowledge collection, not a deployment system. It never needs a connection to a contributor's operational system. It has no scheduled tasks, credentials or background publishing service.
 
 Public case revisions should preserve attribution, limitations, and the difference between reproduced facts and inferences. Use the existing case's public links or appropriate source references; private evidence remains in its original private archive. Disclose AI-assisted drafting where relevant.
+
+## Mandatory Git commit identity and privacy
+
+Before creating or transferring any commit, verify the GitHub-provided noreply
+address of the actual contributor and use it explicitly for both author and
+committer when acting for that contributor. Use repository-local configuration
+and explicit author/committer identity values; do not rely on global defaults,
+web-interface defaults or the connected account's private email. Do not
+misattribute another person's work. If author and committer are different,
+verify both identities independently and preserve appropriate attribution.
+
+Inspect the raw Git commit object before any push: both email fields must match
+the corresponding verified noreply identities. Check the commit message,
+intended files and any new reachable history or tag metadata for sensitive
+information. Push only the exact verified objects to the approved repository
+and branch. After the push, reread the remote raw commit objects and verify
+their IDs, both identities and the intended change. If any identity or result
+is unavailable, ambiguous or different, stop without publishing or retrying;
+report the issue and obtain the owner's approval for a separate remediation.
+Never rewrite existing history or change repository visibility implicitly.
